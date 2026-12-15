@@ -1,5 +1,4 @@
 // Student Score Management System
-// Run with Node.js: node student-score-management-system.js
 
 let students = [
   { name: "Princess", score: 85, department: "Computer Science" },
